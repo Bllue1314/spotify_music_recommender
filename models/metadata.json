@@ -1,0 +1,8 @@
+{
+  "algorithm": "KMeans",
+  "n_clusters": 8,
+  "n_features_in": 10,
+  "training_pipeline": "notebooks/03_KMeans_Clustering_and_Profiling.ipynb",
+  "random_state": 42,
+  "note": "Metadata recorded for the existing artifact; see notebook for K selection, stability analysis and training details."
+}

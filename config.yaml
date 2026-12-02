@@ -1,0 +1,25 @@
+project:
+  name: Spotify Music Recommender
+  random_state: 42
+paths:
+  data_dir: data
+  model_dir: models
+  results_dir: results
+  reports_dir: reports
+preprocessing:
+  genre_weight: 0.3
+  log1p_features:
+    - duration_ms
+    - speechiness
+    - instrumentalness
+    - liveness
+clustering:
+  n_clusters: 8
+  n_init: 20
+  random_state: 42
+recommendation:
+  top_n: 10
+  same_cluster: true
+evaluation:
+  n_queries: 300
+  random_state: 42
