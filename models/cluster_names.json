@@ -1,13 +1,13 @@
 {
   "k": 8,
   "names": {
-    "0": "C0: Nhiều lời nói/Rap",
-    "1": "C1: tươi vui",
-    "2": "C2: Không lời",
-    "3": "C3: Acoustic nhẹ nhàng",
-    "4": "C4: Thu live",
-    "5": "C5: Không lời - Acoustic nhẹ nhàng - u buồn",
-    "6": "C6: Nhiều lời nói/Rap - Thu live",
-    "7": "C7: Năng lượng cao"
+    "0": "Cluster 0 (cần profiling lại)",
+    "1": "Cluster 1 (cần profiling lại)",
+    "2": "Cluster 2 (cần profiling lại)",
+    "3": "Cluster 3 (cần profiling lại)",
+    "4": "Cluster 4 (cần profiling lại)",
+    "5": "Cluster 5 (cần profiling lại)",
+    "6": "Cluster 6 (cần profiling lại)",
+    "7": "Cluster 7 (cần profiling lại)"
   }
 }
